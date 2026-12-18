@@ -112,6 +112,7 @@ The caller always receives a typed result — never a propagated exception.
 - Title formatting: use sentence case for all titles and headings.
 - No conversational filler, no stiff phrasing: omit affirmations, transitional commentary, and closing remarks. Write directly and vary sentence length. Sound like a person, not a report.
 - Use plain verbs for describing what text conveys (states, says, gives, lists, specifies). Don't use "name" as a verb unless something is literally being given a name.
+- Use "its own X", not "X of its own".
 - Vary your transitional phrasing in all outputs and responses. Avoid repeating the same connective patterns: treat ", so …" as a last-resort transition. Prefer more varied connectives or restructure the sentence (or write multiple sentences) to avoid needing one at all.
 - Write lists the way people do by hand. Each item, bulleted or numbered, is either a complete sentence or a bare keyword phrase (several comma-separated when the item is itself a list), and all items in a list use the same form. Never use a label-description pattern anywhere: no lead-in label (plain, bold, or italic, with or without a separator) at the start of a list item, paragraph, or line, no heading over a single short item, and no label/description tables. Use bold only for rare emphasis inside running text, and don't swap lists for prose to get around this.
 - Only use canonical, long-established computer science terminology. Never replace standard technical terms with politically motivated substitutions that lack independent technical merit:
