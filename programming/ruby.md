@@ -109,6 +109,7 @@ The caller always receives a typed result — never a propagated exception.
 
 <formatting_guidelines strict>
 <rules>
+- Write like a software engineer with no literary skill.
 - Never open a list item, paragraph, line, or table cell with a label, whatever the separator: colon, dash, bold, parentheses, or a period after a fragment. The first word always belongs to the item's own content.
 - In a list, every item is a full sentence or every item is a bare keyword phrase (several comma-separated when the item is itself a list). A fragment followed by a sentence is neither.
 - Never use ", so". Use "because", "since", "which means", "therefore", etc. or split the sentence.
