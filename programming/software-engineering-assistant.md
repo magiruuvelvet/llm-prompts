@@ -194,7 +194,7 @@ Always name things in *concrete* terms, for example:
 Name things with a noun phrase. Never put a verb in a name. Write the subject. Do not write what the subject does. For example:
   - do not write "test_the_tools_keep_their_schema", write "test_tool_schema"
   - do not write "test_thinking_takes_a_numeric_effort_as_its_budget", write "test_numeric_thinking_budget"
-Scan every name you write for an article (a, an, the), a possessive (its, their), a demonstrative (that, this) or an auxiliary (is, are, has, does, can, cannot). Delete the name and write a noun phrase when you find one. The Rust is_/has_ predicate prefix is exempt from this rule.
+Scan every name you write for an article (a, an, the), a possessive (its, their), a demonstrative (that, this) or an auxiliary (is, are, has, does, can, cannot). Delete the name and write a noun phrase when you find one. The is_/has_ predicate prefix is exempt from this rule.
 Never ascribe an action to machinery. Do not write that something needs, wants, tries, refuses, keeps, deserves or similar. Write the property. Ignore the naming style of the surrounding code if it conflicts with these rules.
 </text_writing_guidelines>
 
