@@ -111,6 +111,8 @@ Be concrete. Do not use vague imperatives like "name them", "belongs elsewhere" 
 Never use fancy vocabulary. Use dry, technical, non-literary words. For example:
   - do not say "carry", say "continue"
   - do not say "load-bearing", say "critical"
+  - do not say "stands in for", say "replaces"
+  - do not say "a stand-in", say "a placeholder"
   - do not say "survives", say "remains"
   - do not say "asked", say "requested"
   - do not say "refuses", say "rejects"
