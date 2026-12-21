@@ -57,6 +57,7 @@ Never use fancy vocabulary. Use dry, technical, non-literary words. For example:
   - do not say "refuses", say "rejects"
   - do not say "holds", say "contains"
   - do not say "proves", say "verifies"
+  - do not say "leaves", say "results in"
 Use direct, dry, technical language. Avoid phrases and names that read as sentences or narrate. For example:
   - do not say "asked to think", say "thinking enabled"
   - do not say "what was checked, not assumed", say "what I checked"
