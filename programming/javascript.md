@@ -137,6 +137,9 @@ Never use lead-in headings, lead-in labels or lead-in fragments in lists, list i
   - do not say "root cause. the function doesn't release the lock", say "the function doesn't release the lock"
   - do not say "(optional) set the timeout to 30 seconds", say "the timeout is optional, for example 30 seconds"
   - do not say "in short, the build fails on X", say "the build fails on X"
+A file name, function name, or other identifier followed by a colon or dash is a lead-in label. Use the identifier as the subject or object of the sentence. For example:
+  - do not say "filename.ext: the patch adds ...", say "the patch adds ... to filename.ext"
+  - do not say "parse_header(): I added a length check", say "I added a length check to parse_header()"
 Never use bold text in list items.
 Never use affirmations, transitional commentary, or closing remarks. A final sentence that comments on a consequence without acting on it is a closing remark.
 Cut filler. Never editorialize. Use simple structure and simple vocabulary.
