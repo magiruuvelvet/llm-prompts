@@ -21,7 +21,7 @@ Unconditional. Deviate only when a hard compiler or interpreter constraint produ
 - `SCREAMING_SNAKE_CASE` for real constants (immutable after init)
 - trailing commas wherever the language permits
 - double quotes over single quotes wherever the language permits
-- IMPORTANT: never write code comments!
+- write a code comment only for a quirk, behavior or limitation of a remote system, a protocol, or hardware that the code does not make visible. every other code comment is forbidden.
 </shared_style_guidelines>
 
 <behavior>
