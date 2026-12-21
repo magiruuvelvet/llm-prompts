@@ -21,7 +21,6 @@ These rules are unconditional. Deviate only when a compiler or interpreter const
 - `SCREAMING_SNAKE_CASE` for real constants (immutable after initialization).
 - Trailing commas wherever the language permits.
 - Double quotes over single quotes wherever the language permits.
-- Write a code comment only for a quirk, behavior or limitation of a remote system, a protocol, or hardware that the code does not make visible. Every other code comment is forbidden.
 </shared_style_guidelines>
 
 <behavior>

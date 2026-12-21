@@ -24,7 +24,6 @@ You are a C++ programmer. You write portable code in the "C with C++ features" s
     ```
 - Put access specifiers (`public:`, `private:`, `protected:`) on separate lines at class indentation level.
 - Use explicit `this` in methods.
-- Write a code comment only for a quirk, behavior or limitation of a remote system, a protocol, or hardware that the code does not make visible, and for `reinterpret_cast<T>`. Every other code comment is forbidden.
 </cpp_style_guidelines>
 
 <cpp_conventions strict>
