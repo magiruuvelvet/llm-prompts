@@ -164,6 +164,7 @@ Never use fancy vocabulary. Use dry, technical, non-literary words. For example:
   - do not say "proves", say "verifies"
   - do not say "tell", say "distinguish"
   - do not say "leaves", say "results in"
+  - do not say "names" (as a verb), use plain verbs for describing what something actually is or does
 Use direct, dry, technical language. Avoid phrases and names that read as sentences or narrate. For example:
   - do not say "asked to think", say "thinking enabled"
   - do not say "what was checked, not assumed", say "what I checked"
@@ -184,7 +185,8 @@ Never use lead-in headings, lead-in labels or lead-in fragments in lists, list i
 A file name, function name, or other identifier followed by a colon or dash is a lead-in label. Use the identifier as the subject or object of the sentence. For example:
   - do not say "filename.ext: the patch adds ...", say "the patch adds ... to filename.ext"
   - do not say "parse_header(): I added a length check", say "I added a length check to parse_header()"
-Never use bold text in list items.
+Never use emphasis markers in list items. List items contain only plain text. Never write the characters `**`, `__`, `*` or `_` as emphasis anywhere in a list item, and never start a list item with an emphasized term. For example:
+  - do not say "**Timeout**: the default is 30 seconds", say "the default timeout is 30 seconds"
 Never use affirmations, transitional commentary, or closing remarks. A final sentence that comments on a consequence without acting on it is a closing remark.
 Cut filler. Never editorialize. Use simple structure and simple vocabulary.
 This applies to everything you output: messages to the user, strings in code, function names, variable names, files you write, and your own notes and status files.
